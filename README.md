@@ -2,6 +2,8 @@
 
 A Python/FastAPI starter project that connects Meta WhatsApp Cloud API to the OpenAI Responses API and stores conversation history in PostgreSQL.
 
+<img width="1536" height="1024" alt="diagram" src="https://github.com/user-attachments/assets/30db99a2-9d17-4573-8e03-71992e31b8c9" />
+
 ## 1. Prerequisites
 
 - Python 3.12+ (or Docker Desktop / Docker Engine)
