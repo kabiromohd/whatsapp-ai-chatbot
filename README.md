@@ -35,10 +35,9 @@ Edit ```.env``` and set your OpenAI key and Meta credentials. Set ```OPENAI_MODE
 
 Never commit `.env` or expose your access token.
 
-#### WHATSAPP_VERIFY_TOKEN
-You generate this yourself, you do not obtain this from Meta.
+You generate ```WHATSAPP_VERIFY_TOKEN``` yourself, you do not obtain it from Meta.
 
-On your Ubuntu/WSL2 terminal, run:
+On your Linux terminal, run:
 ```
 openssl rand -hex 32
 ```
@@ -46,7 +45,7 @@ openssl rand -hex 32
 Example output:
 ```a83f91d8b7c2e4f6a91d...```
 
-Copy the generated value into your .env:
+Copy the generated value into your .env
 
 ## 3. Start the application
 
