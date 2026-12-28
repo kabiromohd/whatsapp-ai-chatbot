@@ -12,6 +12,20 @@ A Python/FastAPI starter project that connects Meta WhatsApp Cloud API to the Op
 - A Meta Developer account and a WhatsApp Business Platform app/phone number
 
 ## 2. Configure environment
+Clone project repo and also run the following commands:
+```
+git clone https://github.com/kabiromohd/whatsapp-ai-chatbot.git
+
+cd whatsapp-ai-chatbot
+
+python3 -m venv venv
+
+source venv/bin/activate
+
+pip install -r requirements.txt
+```
+
+then
 
 ```bash
 cp .env.example .env
